@@ -6,6 +6,7 @@ The data used in this analysis come from a study by V. M. Savage and G. B. West 
 
 This dataset is composed of __83 rows and 11 columns__. One row represents one animal genus (all 83 rows are unique, no repeats). The columns contain the following values:
 | name | common name of an animal |
+|:-------|:---------------------|
 | genus | genus name in Latin |
 | vore | is an animal carnivorous, herbivorous, insectivorous, or omnivorous |
 | order | order name in Latin |
