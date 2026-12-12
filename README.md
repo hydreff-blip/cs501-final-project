@@ -2,7 +2,7 @@
 _This repository contains file for KSE 2026 Programming and Computing Basics course final project by Ivan Bratyshchenko.\
 Date of oral exam: 18.12 (Fri)_
 
-The data used in this analysis come from a study by V. M. Savage and G. B. West __"A quantitative, theoretical framework for understanding mammalian sleep"__. This study explores __predicting sleep time as a function of body and brain mass__, explaining why a mouse sleeps approximately 14 hours per day while elephants - only 3.5 hours. This dataset can be freely accessed via __Kaggle__: https://www.kaggle.com/datasets/pereyrax/msleep-mammals-sleep-dataset
+The data used in this analysis come from a study by V. M. Savage and G. B. West __"A quantitative, theoretical framework for understanding mammalian sleep"__. This study explores __predicting sleep time of mammals as a function of body and brain mass__, explaining why a mouse sleeps approximately 14 hours per day while elephants - only 3.5 hours. This dataset can be freely accessed via __Kaggle__: https://www.kaggle.com/datasets/pereyrax/msleep-mammals-sleep-dataset
 
 This dataset is composed of __83 rows and 11 columns__. One row represents one animal genus (all 83 rows are unique, no repeats). The columns contain the following values:
 | | |
@@ -18,3 +18,39 @@ This dataset is composed of __83 rows and 11 columns__. One row represents one a
 | awake | total awake time, hr |
 | brainwt | brain weight, kg |
 | bodywt | body weight, kg |
+
+###5 questions
+1. What are the min, max, mean and median of your numeric columns?
+| | sleep_total | sleep_rem | sleep_cycle | awake | brainwt | bodywt |
+|-|-|-|-|-|-|-|
+| mean | 10.433735 | 1.875410 | 0.439583 | 13.567470 | 0.281581 | 166.136349 |
+| min | 1.900000 | 0.100000 | 0.116667 | 4.100000 | 0.000140 | 0.005000 |
+| max | 19.900000 | 6.600000 | 1.500000 | 22.100000 | 5.712000 | 6654.000000 |
+| median | 10.100000 | 1.500000 | 0.333333 | 13.900000 | 0.012400 | 1.670000 |
+
+2. Which are the top 3 and bottom 3 rows by a numeric column?
+TOP-3 by total sleep time:
+1 Little brown bat (Myotis) - 19.9 hrs
+2 Big brown bat (Eptesicus) - 19.7 hrs
+3 Thick-tailed opposum (Lutreolina) - 19.4 hrs
+...
+81 Horse (Equus) - 2.9 hrs
+82 Pilot whale (Globicephalus) - 2.7 hrs
+83 Giraffe (Giraffa) - 1.9 hrs
+
+3. How many rows per category, and the mean of a numeric column per category?
+_You can see the respective plot in results/sleep_time_vore_bar.png_
+|vore|rows|mean total sleep time, hr|
+|-|-|-|
+|herbivores|32|10.378947|
+|omnivores|20|9.509375|
+|carnivores|19|14.940000|
+|insectivores|5|10.925000|
+
+4. How many rows meet a condition you choose? What % of all rows?
+Condition - total sleep time >= 12 hrs.
+Number of rows - 31 (37%).
+
+5. Are two numeric columns related?
+Question: is there a correlation between sleep cycle duration and total sleep time?
+Answer: yes, to some extent (Pearson correlation coefficient -0.4737, which signals about mild inverse correlation).
