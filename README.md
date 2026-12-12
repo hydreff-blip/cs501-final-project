@@ -29,7 +29,7 @@ This dataset is composed of __83 rows and 11 columns__. One row represents one a
 | max | 19.900000 | 6.600000 | 1.500000 | 22.100000 | 5.712000 | 6654.000000 |
 | median | 10.100000 | 1.500000 | 0.333333 | 13.900000 | 0.012400 | 1.670000 |
 
-**2. Which are the top 3 and bottom 3 rows by a numeric column?**\
+**2. Which are the top 3 and bottom 3 rows by a numeric column?**
 
 TOP-3 by total sleep time:\
 1 Little brown bat (Myotis) - 19.9 hrs\
@@ -38,7 +38,7 @@ TOP-3 by total sleep time:\
 ...\
 81 Horse (Equus) - 2.9 hrs\
 82 Pilot whale (Globicephalus) - 2.7 hrs\
-83 Giraffe (Giraffa) - 1.9 hrs\
+83 Giraffe (Giraffa) - 1.9 hrs
 
 **3. How many rows per category, and the mean of a numeric column per category?**\
 _You can see the respective plot in results/sleep_time_vore_bar.png_
