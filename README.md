@@ -60,6 +60,7 @@ Answer: yes, to some extent (Pearson correlation coefficient -0.4737, which sign
 
 ### My own research
 1. How many carnivores, herbivores, omnivores and insectivores are in each conservation category?
+
 There are 6 conservation categories in the dataset:
 - Domesticated: Have been selectively bred over many generations so they are adapted to live alongside humans.
 - Least Concern (LC): Widespread and abundant populations with little immediate threat of extinction.
@@ -67,12 +68,14 @@ There are 6 conservation categories in the dataset:
 - Near Threatened (NT): Close to qualifying for a threatened category in the near future.
 - Vulnerable (VU): High risk of extinction in the wild.
 - Endangered (EN): Very high risk of extinction in the wild.
-Among all 83 rows, 29 lack values for conservation column. Having excluded them, we get the following contingency table:\
+
+Among all 83 rows, 29 lack values for conservation column. Having excluded them, we get the following contingency table:
+
 | | carni | herbi | insecti | omni |
 |:-|:-|:-|:-|:-|
-| cd | 1 | 1 | 0 | 0 |
+| conservation dependent | 1 | 1 | 0 | 0 |
 | domesticated | 2 | 7 | 0 | 1 |
-| en | 1 | 2 | 1 | 0 |
-| lc | 5 | 10 | 2 | 8 |
-| nt | 1 | 3 | 0 | 0 |
-| vu | 4 | 3 | 0 | 0 |
+| endangered | 1 | 2 | 1 | 0 |
+| least concern | 5 | 10 | 2 | 8 |
+| near threatened | 1 | 3 | 0 | 0 |
+| vulnerable | 4 | 3 | 0 | 0 |
