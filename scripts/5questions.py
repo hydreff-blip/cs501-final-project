@@ -29,7 +29,7 @@ print(percent)
 
 #Q5 · Are two numeric columns related?
 sleep_cycle_na = df["sleep_cycle"].isna().sum()   #how many rows are missing values for sleep cycle duration
-sleep_cycle_values = total_rows - sleep_cycle_na   #how many rows HAVE valuse for sleep cycle duration
+sleep_cycle_values = total_rows - sleep_cycle_na   #how many rows HAVE values for sleep cycle duration
 print(sleep_cycle_values)
 
 print(round(df["sleep_total"].corr(df["sleep_cycle"]),4))   #is there a correlation between sleep cycle duration and total sleep time?
