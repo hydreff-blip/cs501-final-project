@@ -79,3 +79,5 @@ Among all 83 rows, 29 lack values for conservation column. Having excluded them,
 | least concern | 5 | 10 | 2 | 8 |
 | near threatened | 1 | 3 | 0 | 0 |
 | vulnerable | 4 | 3 | 0 | 0 |
+
+_You can also see the respective grouped bar plot in results/diet_types_conservation.png_
