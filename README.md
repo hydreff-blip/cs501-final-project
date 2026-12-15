@@ -2,11 +2,11 @@
 _This repository contains file for KSE 2026 Programming and Computing Basics course final project by Ivan Bratyshchenko.\
 Date of oral exam: 18.12 (Fri)_
 
-The data used in this analysis come from a study by V. M. Savage and G. B. West __"A quantitative, theoretical framework for understanding mammalian sleep"__. This study explores __predicting sleep time of mammals as a function of body and brain mass__, explaining why a mouse sleeps approximately 14 hours per day while elephants - only 3.5 hours. This dataset can be freely accessed via __Kaggle__: https://www.kaggle.com/datasets/pereyrax/msleep-mammals-sleep-dataset
+The data used in this analysis come from a study by V. M. Savage and G. B. West __"A quantitative, theoretical framework for understanding mammalian sleep"__. This study aims to __predict sleep time of mammals as a function of body and brain mass__, explaining why a mouse sleeps approximately 14 hours per day while elephants - only 3.5 hours. This dataset can be freely accessed via __Kaggle__: https://www.kaggle.com/datasets/pereyrax/msleep-mammals-sleep-dataset
 
 ## How to run the analysis
 
-To work with the code, first of all clone the repository onto your device. After that, run scripts/main.py. Built-in menu will further navigate you to differents parts of this project.
+To work with the code, first of all clone the repository onto your device. After that, run __scripts/main.py__. Built-in menu will further navigate you to differents parts of this project.
 
 This dataset is composed of __83 rows and 11 columns__. One row represents one animal genus (all 83 rows are unique, no repeats). The columns contain the following values:
 | | |
@@ -86,6 +86,12 @@ Among all 83 rows, 29 lack values for conservation column. Having excluded them,
 
 _You can also see the respective grouped bar plot in results/diet_types_conservation.png_
 
+2. Is there a relationship between brain weight and total sleep time?
+Anomg 83 rows of the table, only 56 contained values for brain weight, so to perform this analysis, the table was substantialy filtered. There is a small negative correlation (Pearson coefficient -0.3605) between these two parameters.
+
+_You can also see the respective grouped bar plot in results/scatter_sleep_time_brainweight.png_
+
+
 ## Conclusion
 1. The data clearly shows that there is some relationship between mammal size and sleep duration; nevertheless, this relationship is seemingly non-linear and requires regression analysis with multiple predictors. Overall, heavier mammals with bigger brains seem to sleep less than the small ones. 
 2. Herbivores have the largest amount of domesticated genera in the dataset, which explains why there are much more data on herbivores in the dataset (it's a lot easier to collect data on domesticated species than on endangered ones).
@@ -94,7 +100,7 @@ _You can also see the respective grouped bar plot in results/diet_types_conserva
 
 ## Problems
 1. I had a problem merging separate tables that I fixed by using pd.concat function
-2. Correlation between brain weight and total sleep time was hard to implement because there is a lot of missing values in the brainwt column
+2. At first I was struggling correlation between brain weight and total sleep time because there is a lot of missing values in the brainwt column
 3. Writing the friendly message function was a bit tricky, I understood that I didn't master functions as well as I thought I did. The hardest part was probably the temination of the code, I tried to implement it using 'break' function and had no idea why it didn't work.
 4. Sometimes when I imported functions into main.py a strange thing happened: when I inserted the function further in the code, after pressing 'Run Python file' the function was executed before any other lines of code.\
 _Example:_

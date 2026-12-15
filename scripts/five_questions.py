@@ -39,12 +39,11 @@ def questions():
 
     #Q5 · Are two numeric columns related?
     print ("\n-----------------\nQUESTION 4\nIs there a relationship between sleep cycle duration and total sleep time?\n-----------------")
-    sleep_cycle_na = df["sleep_cycle"].isna().sum()   #how many rows are missing values for sleep cycle duration
-    sleep_cycle_values = total_rows - sleep_cycle_na   #how many rows HAVE values for sleep cycle duration
+    sleep_cycle_values = df["sleep_cycle"].notna().sum()   #how many rows HAVE values for sleep cycle duration
     print(f"Rows that contain values for sleep cycle duration: {sleep_cycle_values} of {total_rows}.")
 
     corr_coeff = df["sleep_total"].corr(df["sleep_cycle"])   #is there a correlation between sleep cycle duration and total sleep time?
-    print(f"Pearson correlation coefficient sleep cycle duration and total sleep time: {round(corr_coeff, 4)}.")
+    print(f"Pearson correlation coefficient between sleep cycle duration and total sleep time: {round(corr_coeff, 4)}.")
 
     fig, ax = plt.subplots()
     ax.scatter(df["sleep_total"], df["sleep_cycle"])
