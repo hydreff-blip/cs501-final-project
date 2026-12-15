@@ -5,4 +5,5 @@ def open_file():
         file = pd.read_csv("data/msleep.csv")
         return file
     except FileNotFoundError:
-        print(">>>>> Sorry, there is no such file in the folder. Please check if the file exists and if the path is correct.")
+        print("\n>>>>> The dataset seems to be missing from the 'data' folder. Please make sure that the file exists and the path is correct.\n")
+        exit()

@@ -4,6 +4,15 @@ Date of oral exam: 18.12 (Fri)_
 
 The data used in this analysis come from a study by V. M. Savage and G. B. West __"A quantitative, theoretical framework for understanding mammalian sleep"__. This study explores __predicting sleep time of mammals as a function of body and brain mass__, explaining why a mouse sleeps approximately 14 hours per day while elephants - only 3.5 hours. This dataset can be freely accessed via __Kaggle__: https://www.kaggle.com/datasets/pereyrax/msleep-mammals-sleep-dataset
 
+## How to run the analysis
+
+To work with the code, first of all clone the repository onto your device. After that, you can run parts of it separately:
+- scripts/explore.py gives you a quick overview of the dataset
+- scripts/5questions.py provides answers to the 5 questions given by the course instrustor
+- scripts/plots.py creates 3 plots that describe this dataset in further details
+- scripts/own.research.py contains my own exploration of the data
+.csv file for the analysis is contained in the 'data' folder. If the file is missing, code execution will be terminated automatically.
+
 This dataset is composed of __83 rows and 11 columns__. One row represents one animal genus (all 83 rows are unique, no repeats). The columns contain the following values:
 | | |
 |:-------|:---------------------|
@@ -81,3 +90,15 @@ Among all 83 rows, 29 lack values for conservation column. Having excluded them,
 | vulnerable | 4 | 3 | 0 | 0 |
 
 _You can also see the respective grouped bar plot in results/diet_types_conservation.png_
+
+## Conclusion
+1. The data clearly shows that there is some relationship between mammal size and sleep duration; nevertheless, this relationship is seemingly non-linear and requires regression analysis with multiple predictors. Overall, heavier mammals with bigger brains seem to sleep less than the small ones. 
+2. Herbivores have the largest amount of domesticated genera in the dataset, which explains why there are much more data on herbivores in the dataset (it's a lot easier to collect data on domesticated species than on endangered ones).
+3. At the same time, herbivores sleep less on average than mammals of every other diet type. My far-stretched guess is that prey may have evolved to be alert to avoid predators, thus the shorter sleep time.
+
+
+## Problems
+1. I had a problem with a lot of separate tables that I fixed by using pd.concat function
+2. Correlation between brain weight and total sleep time was hard to implement because there is a lot of missing values in the brainwt column
+3. Writing the friendly message function was a bit tricky, I understood that I didn't master functions as well as I thought I did. The hardest part was probably the temination of the code, I tried to implement it using 'break' function and had no idea why it didn't work.
+Still, while doing this project I used absolutely zero AI and I'm tremendously proud of it!
