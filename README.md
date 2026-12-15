@@ -6,12 +6,7 @@ The data used in this analysis come from a study by V. M. Savage and G. B. West 
 
 ## How to run the analysis
 
-To work with the code, first of all clone the repository onto your device. After that, you can run parts of it separately:
-- scripts/explore.py gives you a quick overview of the dataset
-- scripts/5questions.py provides answers to the 5 questions given by the course instrustor
-- scripts/plots.py creates 3 plots that describe this dataset in further details
-- scripts/own.research.py contains my own exploration of the data
-.csv file for the analysis is contained in the 'data' folder. If the file is missing, code execution will be terminated automatically.
+To work with the code, first of all clone the repository onto your device. After that, run scripts/main.py. Built-in menu will further navigate you to differents parts of this project.
 
 This dataset is composed of __83 rows and 11 columns__. One row represents one animal genus (all 83 rows are unique, no repeats). The columns contain the following values:
 | | |
@@ -98,7 +93,23 @@ _You can also see the respective grouped bar plot in results/diet_types_conserva
 
 
 ## Problems
-1. I had a problem with a lot of separate tables that I fixed by using pd.concat function
+1. I had a problem merging separate tables that I fixed by using pd.concat function
 2. Correlation between brain weight and total sleep time was hard to implement because there is a lot of missing values in the brainwt column
 3. Writing the friendly message function was a bit tricky, I understood that I didn't master functions as well as I thought I did. The hardest part was probably the temination of the code, I tried to implement it using 'break' function and had no idea why it didn't work.
+4. Sometimes when I imported functions into main.py a strange thing happened: when I inserted the function further in the code, after pressing 'Run Python file' the function was executed before any other lines of code.\
+_Example:_
+```pyhton
+from explore import explore
+from five_questions import questions
+
+print("Hi! Welcome to my mammalian sleep exploration project! I'll give you an overview of the data from msleep dataset.")
+while True:
+    which_part = input("Which part of the project would you like to see?\n 1 - quick stats\n 2 - answers to 5 questions\n 3 - plots\n 4 - my own research\n (press Enter to exit)\n")
+    if which_part == "1":
+        explore()
+    elif which_part == "2":
+        questions()
+```
+After pressing 'Run' function questions() was executed before print and input. I have no idea why this was happening, I solved it by just renaming the functions and somehow that worked.
+
 Still, while doing this project I used absolutely zero AI and I'm tremendously proud of it!

@@ -2,9 +2,6 @@ from explore import explore
 from five_questions import questions
 from plots import plots
 from my_research import search
-import pandas as pd
-import matplotlib.pyplot as plt
-import numpy as np
 
 print("Hi! Welcome to my mammalian sleep exploration project! I'll give you an overview of the data from msleep dataset.")
 while True:

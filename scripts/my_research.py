@@ -25,6 +25,7 @@ def search():
    cont = pd.crosstab(df.conservation, df.vore)   #contingency table
    print("\nContingency table:")
    print(cont)
+   cont.to_csv("results/diet_types_conservation.csv", index = False)
 
    fig, ax = plt.subplots()
    ax.grouped_bar(cont, labels = cont.columns, colors = ["#00A5E3", "#8DD7BF", "#FF5768", "#FFBF65"])
@@ -33,13 +34,9 @@ def search():
    ax.set_title('Distribution of diet types in conservation categories')
    plt.show()
    fig.savefig("results/diet_types_conservation.png", dpi=150, bbox_inches="tight")
-   print("\n>>>>> Bar plot for this contingency table was saved as results/diet_types_conservation.png\n")
+   print("\n>>>>> Bar plot and contingency table were saved as results/diet_types_conservation.png and results/diet_types_conservation.csv respectively\n")
 
-   # Discoveries: 
-   # 1) There are no domesticated insectivores mentioned in the dataset. 
-   # 2) The biggest part of both domesticated and least concern groups are herbivores.
-   # 3) Omnivores are the safest group of all represented, as they fall only into domesticated and LC categories.
-
+   print("Discoveries:\n 1) There are no domesticated insectivores mentioned in the dataset.\n 2) The biggest part of both domesticated and least concern groups are herbivores.\n 3) Omnivores are the safest group of all represented, as they fall only into domesticated and LC categories.\n")
 
    # 3.2. Scatter plot: brain weight-to-sleep relationship
    #brainweight = df["brainwt"].to_numpy()
