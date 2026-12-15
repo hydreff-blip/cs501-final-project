@@ -1,1 +1,1 @@
-This is a folder in which all results (plots etc.) are collected. It's added to .gitignore so that no plots that are saved after you run the code end up in this repo.
+This is a folder in which all results (plots and csv tables) are collected. It's added to .gitignore so that no plots that are saved after you run the code end up in this repo.
